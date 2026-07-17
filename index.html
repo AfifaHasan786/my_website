@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afifa Bintul Hasan | Portfolio & Resume</title>
+    <meta name="description" content="Resume and portfolio of Afifa Bintul Hasan, Third-year Computer Science Student at Symbiosis Institute of Technology, Pune. Specializing in Cloud, Full-stack Web Development, and Chatbots.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-lavender">
+    <!-- Background blob shapes for cheerful visual interest -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Floating Navigation Bar -->
+    <header class="navbar-container">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <span class="logo-text">ABH</span>
+                <span class="logo-dot">.</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link active">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher Capsule -->
+                <div class="theme-switcher">
+                    <button class="theme-btn active" data-theme="lavender" title="Lavender Sky Theme">
+                        <span class="theme-indicator lavender"></span>
+                    </button>
+                    <button class="theme-btn" data-theme="mint" title="Mint Breeze Theme">
+                        <span class="theme-indicator mint"></span>
+                    </button>
+                    <button class="theme-btn" data-theme="peach" title="Sunny Peach Theme">
+                        <span class="theme-indicator peach"></span>
+                    </button>
+                </div>
+                <!-- PDF / Print Trigger -->
+                <button class="btn btn-secondary btn-print" onclick="window.print()" title="Print / Save PDF">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                        <rect x="6" y="14" width="12" height="8"></rect>
+                    </svg>
+                    <span>Print</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-content">
+        
+        <!-- Hero / About Section -->
+        <section id="about" class="section hero-section">
+            <div class="container hero-grid">
+                
+                <!-- Hero Left: Profile Picture & Badge -->
+                <div class="hero-image-area">
+                    <div class="avatar-wrapper">
+                        <img src="avatar.png" alt="Afifa Bintul Hasan" class="avatar-img" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=afifa';">
+                        <div class="avatar-ring"></div>
+                    </div>
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Available for Cloud & Web Internships</span>
+                    </div>
+                </div>
+
+                <!-- Hero Right: Title, Bio, Contact Pills -->
+                <div class="hero-details">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <h1 class="hero-name">Afifa Bintul Hasan</h1>
+                    <h2 class="hero-title">Third-year CSE Student & Cloud Enthusiast</h2>
+                    
+                    <p class="hero-bio">
+                        Currently pursuing my Bachelor of Technology in Computer Science and Engineering at <strong>Symbiosis Institute of Technology, Pune</strong>. I specialize in building full-stack web platforms, designing conversational AI interfaces, and deploying static/serverless cloud architectures. I love crafting clean, accessible solutions that solve real-world problems.
+                    </p>
+
+                    <!-- Contact Details Capsule Grid -->
+                    <div class="contact-card-grid">
+                        <div class="contact-item" data-value="hasanafifabintul@gmail.com">
+                            <div class="contact-icon email-bg">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Email Me</span>
+                                <a href="mailto:hasanafifabintul@gmail.com" class="contact-link">hasanafifabintul@gmail.com</a>
+                            </div>
+                            <button class="btn-copy" onclick="copyText('hasanafifabintul@gmail.com', this)" title="Copy Email">
+                                <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            </button>
+                        </div>
+
+                        <div class="contact-item" data-value="+91 9565822557">
+                            <div class="contact-icon phone-bg">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Call Me</span>
+                                <a href="tel:+919565822557" class="contact-link">+91 9565822557</a>
+                            </div>
+                            <button class="btn-copy" onclick="copyText('+91 9565822557', this)" title="Copy Phone">
+                                <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- External Links Capsules -->
+                    <div class="social-links-container">
+                        <a href="https://www.linkedin.com/in/afifa-bintul-hasan-838067302/" target="_blank" class="social-chip linkedin-chip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-icon"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                        <a href="https://github.com/AfifaHasan786" target="_blank" class="social-chip github-chip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-icon"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                        <a href="https://hackerrank.com/profile/hasanafifabintul" target="_blank" class="social-chip hackerrank-chip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="social-icon"><path d="M18 3H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"></path><path d="M9 8l3 3 3-3M9 16l3-3 3 3"></path></svg>
+                            <span>HackerRank</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="arrow-icon"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section timeline-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Journey</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="timeline">
+                    <!-- SIT Pune -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot-container">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-card card-hover-glow">
+                            <div class="timeline-header">
+                                <span class="timeline-period">2023 - 2027</span>
+                                <h3 class="timeline-degree">Bachelor of Technology</h3>
+                                <h4 class="timeline-major">Computer Science and Engineering</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="timeline-inst">Symbiosis Institute of Technology, Pune</p>
+                                <p class="timeline-desc">Engaged in core coursework including DBMS, Operating Systems, OOP, and Design & Analysis of Algorithms. Developing deep knowledge of cloud architectures, software principles, and practical application design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Central Hindu Girls School -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot-container">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-card card-hover-glow">
+                            <div class="timeline-header">
+                                <span class="timeline-period">2023</span>
+                                <h3 class="timeline-degree">Central Hindu Girls School, Varanasi</h3>
+                                <div class="score-badge">78.4%</div>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="timeline-inst">AISSCE (Class XII Board)</p>
+                                <p class="timeline-desc">Focused on Science stream (Physics, Chemistry, Mathematics, Computer Science).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DALIMSS Sunbeam -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot-container">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-card card-hover-glow">
+                            <div class="timeline-header">
+                                <span class="timeline-period">2021</span>
+                                <h3 class="timeline-degree">DALIMSS Sunbeam School</h3>
+                                <div class="score-badge">95.16%</div>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="timeline-inst">AISSE (Class X Board)</p>
+                                <p class="timeline-desc">Active participant in extra-curricular activities including Debates, Elocution, Inter-school Spelling Bee Competitions, and served as a Council Member.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Creations</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: SkillConnect -->
+                    <article class="project-card card-hover-glow">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-meta">Full-Stack Application</span>
+                                <h3 class="project-title">SkillConnect: Skill-Based Connection Platform</h3>
+                            </div>
+                            <p class="project-desc">
+                                A web platform built to connect and match users, volunteers, and administrators based on specific skill sets and interests, utilizing dynamic matchmaking logic.
+                            </p>
+                            <ul class="project-bullets">
+                                <li>Developed a full-stack architecture mapping volunteers to community roles using relational database queries.</li>
+                                <li>Designed and coded a secure authentication portal with role-based dashboard access controls.</li>
+                                <li>Implemented rigorous client-side and server-side data validations to ensure database integrity.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag tag-java">Java</span>
+                                <span class="tag tag-js">JavaScript</span>
+                                <span class="tag tag-mysql">MySQL</span>
+                                <span class="tag tag-html">HTML/CSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: AWS S3 Deploy -->
+                    <article class="project-card card-hover-glow">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-meta">Cloud Infrastructure</span>
+                                <h3 class="project-title">Static Website Deployment via Amazon S3</h3>
+                            </div>
+                            <p class="project-desc">
+                                End-to-end development and hosting setup of a static college admission web portal utilizing cloud storage and distribution mechanisms.
+                            </p>
+                            <ul class="project-bullets">
+                                <li>Deployed high-availability static assets leveraging AWS Simple Storage Service (S3) bucket hosting configurations.</li>
+                                <li>Set up policies for public read access, index page routing, error pages, and custom bucket CORS policies.</li>
+                                <li>Acquired expertise in cloud object storage versioning, permissions, and optimized delivery layouts.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag tag-aws">AWS S3</span>
+                                <span class="tag tag-html">HTML/CSS</span>
+                                <span class="tag tag-js">JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Lex Chatbot -->
+                    <article class="project-card card-hover-glow">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-meta">Conversational AI</span>
+                                <h3 class="project-title">Hotel Booking Chatbot using Amazon Lex</h3>
+                            </div>
+                            <p class="project-desc">
+                                A conversational AI interface built to automate booking operations with state management, validations, and serverless fulfillment.
+                            </p>
+                            <ul class="project-bullets">
+                                <li>Configured intents, utterances, slots, and slot-elicitation workflows for room reservations.</li>
+                                <li>Integrated AWS Lambda functions as code hooks to dynamically validate slots and process final booking logic.</li>
+                                <li>Monitored chatbot behavior, session attributes, and invocation logs using AWS CloudWatch.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag tag-aws">Amazon Lex V2</span>
+                                <span class="tag tag-aws">AWS Lambda</span>
+                                <span class="tag tag-aws">CloudWatch</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">My Arsenal</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+
+                <!-- Skills Dashboard Layout -->
+                <div class="skills-dashboard">
+                    <!-- Dashboard Tabs -->
+                    <div class="skills-tabs">
+                        <button class="tab-btn active" data-tab="all">All Skills</button>
+                        <button class="tab-btn" data-tab="cloud">Cloud & Infrastructure</button>
+                        <button class="tab-btn" data-tab="web">Web Development</button>
+                        <button class="tab-btn" data-tab="languages">Languages & Tools</button>
+                        <button class="tab-btn" data-tab="coursework">Academic Foundation</button>
+                    </div>
+
+                    <!-- Skills Grid Container -->
+                    <div class="skills-grid">
+                        
+                        <!-- Cloud Category -->
+                        <div class="skill-category-card card-hover-glow" data-category="cloud">
+                            <h3 class="skill-category-title">Cloud Platforms & Concepts</h3>
+                            <div class="skills-list">
+                                <div class="skill-pill">
+                                    <span class="skill-name">Amazon Web Services (AWS)</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">AWS S3 / Bucket Hosting</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">AWS Lambda (FaaS)</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Amazon Lex V2 (AI Chatbots)</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Cloud Storage & IAM</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Web Dev Category -->
+                        <div class="skill-category-card card-hover-glow" data-category="web">
+                            <h3 class="skill-category-title">Web Development</h3>
+                            <div class="skills-list">
+                                <div class="skill-pill">
+                                    <span class="skill-name">HTML5 / Semantic HTML</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">CSS3 / Responsive Design</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">JavaScript (ES6+)</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">React JS</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Full-Stack Integration</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Languages & Tools Category -->
+                        <div class="skill-category-card card-hover-glow" data-category="languages">
+                            <h3 class="skill-category-title">Languages & Dev Tools</h3>
+                            <div class="skills-list">
+                                <div class="skill-pill">
+                                    <span class="skill-name">Java</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">C / C++</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">SQL (Relational DBs)</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">VS Code / IDEs</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Course Work Category -->
+                        <div class="skill-category-card card-hover-glow" data-category="coursework">
+                            <h3 class="skill-category-title">Academic Foundation</h3>
+                            <div class="skills-list">
+                                <div class="skill-pill">
+                                    <span class="skill-name">Object Oriented Programming</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Database Management Systems</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Design & Analysis of Algorithms</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                                <div class="skill-pill">
+                                    <span class="skill-name">Operating Systems</span>
+                                    <div class="skill-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section achievements-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Milestones</span>
+                    <h2 class="section-title">Achievements</h2>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card card-hover-glow">
+                        <div class="achievement-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                            </svg>
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-date">June 2025 - July 2025</span>
+                            <h3 class="achievement-title">Cloud Computing Training</h3>
+                            <span class="achievement-org">Corizo Edutech</span>
+                            <p class="achievement-details">Completed comprehensive training covering core cloud technologies, storage structures, network configurations, and IAM governance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card card-hover-glow">
+                        <div class="achievement-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-date">July 2025 - August 2025</span>
+                            <h3 class="achievement-title">Cloud Computing Internship</h3>
+                            <span class="achievement-org">Corizo Edutech & IIT Bombay (Mood Indigo)</span>
+                            <p class="achievement-details">Participated in hands-on tasks building and configuring services in partnership with IIT Bombay's Mood Indigo tech divisions, deploying live serverless environments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container contact-grid">
+                
+                <!-- Contact Left: Connect Info -->
+                <div class="contact-details-side">
+                    <span class="contact-sub">Get In Touch</span>
+                    <h2 class="contact-title">Let's build something awesome together!</h2>
+                    <p class="contact-message">
+                        I am always open to discussing internship opportunities, cloud projects, or just chatting about computer science. Drop me a line, and I will get back to you as soon as possible!
+                    </p>
+
+                    <div class="big-contact-list">
+                        <div class="big-contact-item">
+                            <div class="contact-icon email-bg">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <span class="big-contact-title">Email</span>
+                                <a href="mailto:hasanafifabintul@gmail.com" class="big-contact-value">hasanafifabintul@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="big-contact-item">
+                            <div class="contact-icon phone-bg">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <span class="big-contact-title">Phone</span>
+                                <a href="tel:+919565822557" class="big-contact-value">+91 9565822557</a>
+                            </div>
+                        </div>
+
+                        <div class="big-contact-item">
+                            <div class="contact-icon location-bg">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <span class="big-contact-title">Location</span>
+                                <span class="big-contact-value">Pune / Varanasi, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Right: Form -->
+                <div class="contact-form-side">
+                    <div class="contact-form-card card-hover-glow">
+                        <form id="resume-contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" required placeholder="Let's discuss an internship">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Hi Afifa, I'd love to chat about your project..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                        
+                        <!-- Thank You Success State Modal Overlay inside the card -->
+                        <div class="form-success-overlay" id="form-success-message">
+                            <div class="success-content">
+                                <div class="success-icon-wrapper">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <h3 class="success-title">Message Sent!</h3>
+                                <p class="success-text">Thank you, <span id="sender-name">guest</span>! Your simulated message has been received. I will connect with you shortly.</p>
+                                <button class="btn btn-secondary btn-sm" onclick="resetForm()">Send Another</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="container footer-content">
+            <p class="footer-copy">&copy; 2026 Afifa Bintul Hasan. All rights reserved.</p>
+            <p class="footer-built">Designed and developed with light & cheerful vibes. Built for Tech Leads.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
